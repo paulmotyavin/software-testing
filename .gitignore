@@ -1,0 +1,10 @@
+.vs/
+.idea/
+**/bin/
+**/obj/
+**/packages/
+**/TestResults/
+**/target/
+*.user
+*.suo
+.env
