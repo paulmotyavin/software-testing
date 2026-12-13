@@ -11,7 +11,7 @@
 
 ## Нагрузочное тестирование
 
-[Практика JMeter: HTTP](docs/jmeter/practice-6.md) · [Практика JMeter: SMTP](docs/jmeter/practice-7.md). Сохранились материалы отчётов, оригинальные JMX не найдены. Нагрузочные сценарии повторно не запускались.
+[Практика JMeter: HTTP](docs/jmeter/practice-6.md) · [Практика JMeter: SMTP](docs/jmeter/practice-7.md). В репозитории — отчёты по учебным сценариям; файлы JMX отсутствуют.
 
 ## Модульное тестирование
 
