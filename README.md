@@ -4,6 +4,8 @@
 
 ## Ручное тестирование
 
+[Разбор дефекта WPF](docs/defects/wpf-formatted-email.md) — как воспроизвести ошибку отправки письма и проверить влияние форматирования и изображения.
+
 - [Тест-план Lamoda](docs/manual/lamoda-test-plan.md)
 - [Таблица решений](docs/manual/decision-table.md)
 - [Тест-кейсы веб-сервисов](docs/manual/web-test-cases.md) и [почтового клиента WPF](docs/manual/wpf-email-test-cases.md)
@@ -11,7 +13,10 @@
 
 ## Нагрузочное тестирование
 
-[Практика JMeter: HTTP](docs/jmeter/practice-6.md) · [Практика JMeter: SMTP](docs/jmeter/practice-7.md). В репозитории — отчёты по учебным сценариям; файлы JMX отсутствуют.
+- [HTTP в JMeter](docs/jmeter/practice-6.md) — четыре сценария, проверка кода ответа и разбор ошибок подключения.
+- [SMTP в JMeter](docs/jmeter/practice-7.md) — сравнение двух способов запуска для писем с текстом и вложениями.
+
+В отчётах приведены оригинальные скриншоты JMeter за 2023 год. Файлы JMX не сохранились в доступных материалах.
 
 ## Модульное тестирование
 
